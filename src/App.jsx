@@ -12,6 +12,7 @@ function App() {
 	const API_KEY = import.meta.env.VITE_API_KEY
 
 	// Função de busca:
+  //Atualização do Github
 	const handleSearch = async () => {
 		if (!city) return
 
